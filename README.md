@@ -1,48 +1,44 @@
 # GenieOps Frontend Assessment
 
-**Candidate:** Amira Zidi  
-**Role:** Frontend Developer (React / Next)  
-**Tech Stack:** React, Framer Motion, Tailwind CSS, JavaScript  
+A one-page landing experience built for the GenieOps frontend assessment: a scroll-driven timeline with parallax layers, light beams and a dark mode toggle.
 
----
+**🌐 Live demo:** [genie-ops-assessment-amira-zidi.vercel.app](https://genie-ops-assessment-amira-zidi.vercel.app/)
 
-## Project Overview
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat&logo=next.js&logoColor=fff)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=000)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat&logo=tailwindcss&logoColor=fff)
 
-This project was built as part of the **GenieOps frontend assessment**. It demonstrates modern frontend skills.
+## Features
+
+- **Scroll-driven timeline:** each step fades and slides in as you scroll, using Framer Motion's `useScroll` and `useTransform`.
+- **Parallax section:** background layers move at different speeds to add depth.
+- **Dark mode:** a toggle switches the whole page between light and dark themes.
+- **Responsive layout** built with Tailwind CSS.
 
 ## Components
 
-- **Hero.jsx:**  
-  The landing section of the app. It also includes the Navbar.jsx inside it.
+| Component | Role |
+|---|---|
+| `Hero.jsx` | Landing section, includes the navbar |
+| `Navbar.jsx` | Top navigation with links |
+| `ParallaxSection.jsx` | Parallax layers and scroll-based motion |
+| `Timeline.jsx` | Tracks scroll progress and drives the steps |
+| `Step.jsx` | One timeline step, with glow and visibility tied to scroll |
+| `DarkMode.jsx` | Light / dark toggle |
 
-- **Navbar.jsx:**  
-  The top navigation bar with links and a dark/light mode toggle.
+## Run it locally
 
-- **ParallaxSection.jsx:**  
-  Handles parallax effects and scroll-based animations. I used Framer Motion to add smooth depth and motion as you scroll.
-
-- **Timeline.jsx:**  
-  The main scroll-driven timeline. It tracks scroll progress with Framer Motion’s `useScroll` and triggers animations for each step in Step.jsx.
-
-- **Step.jsx:**  
-  Represents each step in the timeline. Steps fade in and translate as you scroll, with glow and visibility controlled dynamically using Framer Motion’s `useTransform`.
-
-
----
-
-## How to Run The Project
-
-cd frontend-assessment
-
-# Install dependencies
+```bash
+git clone https://github.com/AmiraZidi/GenieOps-Assessment-Amira-Zidi.git
+cd GenieOps-Assessment-Amira-Zidi
 npm install
-
-# Start the development server
 npm run dev
+```
 
+Then open http://localhost:3000.
 
-# Contact
+## Contact
 
-**Amira Zidi** 
-- **Email: [zidiamira290@gmail.com](mailto:zidiamira290@gmail.com)**
-- **Portfolio: [portfolio-amira-zidi.vercel.app](https://portfolio-amira-zidi.vercel.app/)**
+**Amira Zidi**, Full Stack JavaScript / TypeScript Developer
+[Portfolio](https://portfolio-amira-zidi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amira-zidi/) · [Email](mailto:zidiamira290@gmail.com)
